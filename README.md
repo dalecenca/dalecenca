@@ -9,10 +9,7 @@ int main() {
 
     bool dale = true;
 
-    if (dale)
-        std::cout << "dale\n";
-    else 
-        std::cout << "dalecenca\n";
+    std::cout << (dale ? "dale\n" : "dalecenca\n");
 
     return 0;
 }
