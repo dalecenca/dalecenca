@@ -1,7 +1,7 @@
 # 🐙  __AQUI NÓS DALE; SE TU NÃO DALE: _DALECENÇA!___ 🐙
 
 ~~~C++
-#include <iostream>
+#include <bits/stdc++.h>
 
 int main() {
     std::ios_base::sync_with_stdio(false);
@@ -9,11 +9,10 @@ int main() {
 
     bool dale = true;
 
-    if (dale) {
+    if (dale)
         std::cout << "dale\n";
-    } else {
+    else 
         std::cout << "dalecenca\n";
-    }
 
     return 0;
 }
@@ -27,13 +26,13 @@ int main() {
 
 | Período 1 | Período 2 | Período 3 | Período 4 | Período 5 | Período 6 | Período 7 | Período 8 |
 | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-| 2026.1 ☑️ | 2026.3 🚧 | 2027.1 🚧 | 2027.3 🚧 | 2028.1 🚧 | 2028.3 🚧 | 2029.1 🚧 | 2029.3 🚧 |
+| 2026.1 ☑️ | 2026.3 ☑️ | 2027.1 🚧 | 2027.3 🚧 | 2028.1 🚧 | 2028.3 🚧 | 2029.1 🚧 | 2029.3 🚧 |
 
-### <img height="48" src="assets/microraptor.png" alt="Microraptor" align="absmiddle"/> &nbsp; Microraptor 2026.1 - 🚧
+### <img height="48" src="assets/microraptor.png" alt="Microraptor" align="absmiddle"/> &nbsp; Microraptor 2026.1 - 2026.3 - 🚧
 
 #### _Desempenho_
 
-### <img height="48" src="assets/letscomp.jpg" alt="LetsComp" align="absmiddle"/> &nbsp; LetsComp 2026.1 - 🚧
+### <img height="48" src="assets/letscomp.jpg" alt="LetsComp" align="absmiddle"/> &nbsp; LetsComp 2026.1 - 2026.3 - 🚧
 
 ## 🦑 NUNCA DE TENTÁCULOS ATADOS 🦑
 
